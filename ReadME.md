@@ -1,1 +1,1 @@
-studing about the github
+studing about the github.
